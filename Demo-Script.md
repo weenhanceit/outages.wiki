@@ -22,3 +22,4 @@ Demo:
 6. Have the person who can create a CI, build a two-server cluster behind the load balancer, and put an application on top of it
 7. When the person gets the e-mail about the outage being overdue, have the CI-updater check the completed box, so everyone can see they get notified that it's done
 8. Ask for feedback
+9. Ask if they can introduce us to anyone else for feedback
